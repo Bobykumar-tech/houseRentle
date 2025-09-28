@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home for rent</title>
+    <link rel="stylesheet" href="/styling/project.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+</head>
+<body>
+    <%- include('navbar.ejs') %>
+    <div id="container" >
+        <div id="img">    
+        </div>
+        <div id="content">
+            <h4>More Of Life Beautiful Moments</h4>
+            <p>
+                Parents need to know that Home for Rent is a Thai horror film
+                 about a family who rent out their home to some people
+                  who might be involved in a cult. Loosely based on a true 
+                  story, this thriller has demonic dead girls who come out of
+                   mirrors and dolls, killing, violence, gore, and some jump scares
+                   Parents need to know that Home for Rent is a Thai horror film
+                   about a family who rent out their home to some people
+                    who might be involved in a cult. Loosely based on a true 
+                    story, this thriller has demonic dead girls who come out of
+                     mirrors and dolls, killing, violence, gore, and some jump scares
+                     Parents need to know that Home for Rent is a Thai horror film
+                     about a family who rent out their home to some people
+                      who might be involved in a cult. Loosely based on a true 
+                      story, this thriller has demonic dead girls who come out of
+                       mirrors and dolls, killing, violence, gore, and some jump scares
+            </p>
+        </div>
+       <div id="search">
+        <form action="/search" method="post">
+        <input type="text" id="locate"  name="locate" placeholder="Search Location For Home" required>
+        <button type="submit" id="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </form>
+       </div>
+        <div id="example">
+            <% for( let index = 0; index < len; index++ ) { %>
+               <div class="ex">
+                <img src="<%= startData[index].image %>" alt=""  class="ex1">
+                <div class="ex2">
+                    <div class="detail"><p class="Location"><i class="fa-solid fa-location-dot"></i></p><p class="Location"><%= startData[index].location %></p></div>
+                    <div class="detail"><p></p><p class="Size"><%= startData[index].size %></p></div>
+                    <div class="detail"><p class="rent"><i class="fa-solid fa-indian-rupee-sign"></i></p><p class="rent"><%= startData[index].rent %></p></div>
+                </div>
+                <div class="ex5">
+                <div class="ex4"><i class="fa-solid fa-user-plus"></i></div>
+                <div class="ex3">
+                    <div class="detail"><p></p><p class="name"><%= startData[index].username %></p></div>
+                    <div class="detail"><p class="email"><i class="fa-solid fa-envelope"></i></p><p class="email"><%= startData[index].email %></p></div>
+                    <div class="detail"><p  class="contact"><i class="fa-solid fa-phone"></i></p><p class="contact"><%= startData[index].contact %></p></div>
+                </div>
+                </div>
+            </div>
+            
+            <% } %>
+           
+        </div>
+        <a href="/explore" id="explore">Explore<i class="fa-solid fa-arrow-right"></i></a>
+        
+   
+
+    </div>
+    <div id="footer">
+        <div id="footer1">
+            <a href="https://www.instagram.com/bobykumar8338?igsh=ZGUzMzM3NWJiOQ==" class="social"><i class="fa-brands fa-square-instagram"></i></a>
+            <a href="https://www.linkedin.com/in/boby-kumar-35a33a271?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="social"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://www.instagram.com/bobykumar8338?igsh=ZGUzMzM3NWJiOQ==" class="social"><i class="fa-brands fa-square-twitter"></i></a>
+            <a href="https://www.facebook.com/share/1CPMfNkR5S/" class="social"><i class="fa-brands fa-square-facebook"></i></a>
+        </div>
+        <div id="footer2">
+        <a href="/home"  class="sign1" >Home</a>
+        <a href="signIn"  class="sign1" >Sign in</a>
+        <a href="signUp" class="sign1">Sign up</a>
+        <a href="/about" class="sign1">About us</a> 
+        </div> 
+    </div>
+    <script >
+     document.getElementById("navicon").addEventListener("click",()=>{
+        document.querySelector(".nav").classList.remove("hide");
+     });
+    </script>
+</body>
+</html>

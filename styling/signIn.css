@@ -1,0 +1,90 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+body{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color:#96897f  ;
+}
+.container{
+    height: 300px;
+    width: 45%;
+    margin-top: 10%;
+    background-color:  #625750;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 5px 5px 10px  #433b36 ;
+    border-radius: 10px;
+    color: rgb(231, 223, 223);
+}
+h5{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-right: 10%;
+    font-size: 20px;
+}
+input{
+    outline: none;
+    border: 1px solid black;
+    border-radius: 5px;
+    background-color: rgb(232, 222, 222);
+    padding: 4px;
+   
+
+}
+form{
+    height: 80%;
+    width: 80%;
+    margin-top: 20px;
+}
+#Username{
+    margin-bottom: 6px;
+    height: 20px;
+    width: 100%;
+    font-size: 20px;
+    font-weight: 600;
+    text-transform: capitalize;
+
+}
+label{
+    font-size: 25px;
+    font-weight: 600;
+}
+#passward{
+    margin-bottom: 20px;
+    font-size: 20px;
+    font-weight: 600;
+    height: 20px;
+    width: 100%;
+}
+#submit{
+    height: 40px;
+    width: 40%;
+    font-size: 25px;
+    margin-left: 30%;
+    margin-top: 10px;
+    border-radius: 5px;
+    background-color: rgba(82, 79, 47, 0.912);
+    color: rgb(232, 222, 222);
+    border: none;
+
+}
+#submit:hover{ 
+    transition: all 0.75s  ease-in-out 0.25s;
+    background-color: rgb(255, 132, 0);
+    
+}
+@media (max-width:770px){
+    .container{
+        width: 80%;
+    }
+       #submit{
+        width: 70%;
+        margin-left: 15%;
+    }
+}

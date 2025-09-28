@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/styling/signData.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+</head>
+<body>
+    <div id="conatainer">
+        <div id="cnt1">
+           <div id="img"><i class="fa-solid fa-user-plus"></i></div>
+            <p id="name" > <%= Name %> </p> 
+            <p id="id" > <%= Id %> </p> 
+           <div id="button">
+           <a href="/addHome"> + Add Home</a>
+           <a href="/home"> Back</a>
+           </div>
+        </div>
+        <div id="cnt2">
+        <% card.forEach(card1 => { %>
+            <% if (card1.username==Name)
+             { %>
+             
+               <div class="ex">
+                <div class="img">
+                    <a href="delete" class="cross"><i class="fa-solid fa-xmark"></i></a>
+                    <img src="<%= card1.image %>" alt=""  class="ex1" >
+                </div>
+                
+                <div class="ex2">
+                    <div class="detail"><p class="Location"><i class="fa-solid fa-location-dot"></i></p><p class="Location"><%= card1.location %></p></div>
+                    <div class="detail"><p></p><p class="Size"><%= card1.size %></p></div>
+                    <div class="detail"><p class="rent"><i class="fa-solid fa-indian-rupee-sign"></i></p><p class="rent"><%= card1.rent %></p></div>
+                </div>
+                <div class="ex5">
+                <div class="ex4"><i class="fa-solid fa-user-plus"></i></div>
+                <div class="ex3">
+                    <div class="detail"><p></p><p class="name"><%= card1.username %></p></div>
+                    <div class="detail"><p  class="email"><i class="fa-solid fa-envelope"></i></p><p class="email"><%= card1.email %></p></div>
+                    <div class="detail"><p class="contact"><i class="fa-solid fa-phone"></i></p><p class="contact"><%= card1.contact %></p></div>
+                </div>
+                </div>
+            </div>
+           
+            <% } %>
+        <% }) %>
+         </div>
+        
+    </div>
+    </div>
+    
+</body>
+</html>
+<!-- <i class="fa-solid fa-phone"></i>
+<i class="fa-regular fa-envelope"></i> -->

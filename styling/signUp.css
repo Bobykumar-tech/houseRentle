@@ -1,0 +1,101 @@
+
+*{
+    margin: 0%;
+    padding: 0%;
+}
+body{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color:#96897f  ;
+}
+
+
+.container{
+    height: 400px;
+    width: 50%;
+    margin-top: 5%;
+    background-color:  #625750;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 5px 5px 10px  #433b36 ;
+    border-radius: 10px;
+    color: rgb(231, 223, 223);
+    
+
+}
+label{
+    font-size: 25px;
+    font-weight: 600;
+}
+h5{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-right: 10%;
+    font-size: 20px;
+}
+input{
+    outline: none;
+    border: 1px solid black;
+    border-radius: 5px;
+    background-color: rgb(232, 222, 222);
+    padding: 4px;
+   
+
+}
+form{
+    height: 80%;
+    width: 80%;
+    margin-top: 20px;
+}
+#Username{
+    margin-bottom: 4px;
+    height: 20px;
+    width: 100%;
+
+}
+#passward{
+    margin-bottom: 8px;
+    height: 20px;
+    width: 100%;
+    text-transform: capitalize;
+}
+#email{
+    margin-bottom: 4px;
+      height: 20px;
+    width: 100%;
+}
+#date{
+   margin-bottom: 4px; 
+     height: 20px;
+    width: 100%; 
+}
+#submit{
+    height: 40px;
+    font-size: 25px;
+    width: 40%;
+    margin-left: 30%;
+    margin-top: 5px;
+    border-radius: 5px;
+    background-color: rgba(75, 72, 38, 0.912);
+    color: rgb(232, 222, 222);
+    border: none;
+
+}
+#submit:hover{ 
+    transition: all 0.75s  ease-in-out 0.25s;
+    background-color: rgb(255, 132, 0);
+    
+}
+@media (max-width:770px){
+    .container{
+        width: 80%;
+    }
+    #submit{
+        width: 70%;
+        margin-left: 15%;
+    }
+}

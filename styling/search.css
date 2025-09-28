@@ -1,0 +1,129 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    
+
+}
+p{
+    color: black;
+}
+body{
+    height: 100vh;
+    width: 100%;
+    background-color:#96897f ;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
+
+#cnt2{
+    height: 60%;
+    width:70%;
+    display:flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    
+}
+.name{
+    text-transform: capitalize;
+    font-weight: 700;
+    font-size: 18px;
+}
+.email{
+      text-transform:none;
+    font-weight: 550;
+    font-size: 12px;
+    margin-left: 2%;
+}
+.contact{
+    text-transform:none;
+    font-weight: 550;
+    font-size: 12px;
+    margin-left: 2%;
+}
+.Location{
+      text-transform: capitalize;
+    font-weight: 700;
+    font-size: 20px;
+}
+.Size{
+      text-transform: uppercase;
+    font-weight: 600;
+    font-size: 16px;
+    margin-bottom: 2%;
+}
+.rent{
+    text-transform: capitalize;
+    font-weight: 600;
+    font-size: 18px;
+   
+
+}
+.ex{
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    height: 280px;
+    border-radius: 5px;
+    margin-right: 24px;
+    margin-top: 24px;
+    background-color: white ;
+    box-shadow: 5px 5px 10px  #61554a;
+}
+.ex:hover{
+    transition: all 0.75s  ease-in-out 0.25s;
+    transform: scale(1.25);
+}
+.ex1{
+    height: 140px;
+    border-radius: 5px;
+    width: 100%;
+    background-size:cover;
+}
+.ex2{
+    margin-top: 5px;
+    height: 75px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    font-size: 10px;
+    text-transform: capitalize;
+
+}
+.ex3{
+    height: 100%;
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+}
+.ex4{
+     height: 60%;
+     width: 30%;
+     font-size: 20px;
+     border-radius: 50%;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     margin:3px 3px 17px 3px;
+     
+}
+.ex5{
+    margin-top: 5px;
+    height: 65px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    background-color:rgb(239, 233, 233) ;
+    border-radius: 5px; 
+}
+.detail{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    
+
+}

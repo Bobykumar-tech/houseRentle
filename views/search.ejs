@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>search home</title>
+    <link rel="stylesheet" href="/styling/search.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+</head>
+<body>
+       <%- include('navbar.ejs') %>
+
+         <div id="cnt2">
+        <% searchvalue.forEach(val => { %>
+            
+             <% if (val.location===p) { %>
+              
+            
+             
+               <div class="ex">
+                <img src="<%= val.image %>" alt=""  class="ex1">
+                <div class="ex2">
+                    <div class="detail"><p class="Location"><i class="fa-solid fa-location-dot"></i></p><p class="Location"><%= val.location %></p></div>
+                    <div class="detail"><p></p><p class="Size"><%= val.size %></p></div>
+                    <div class="detail"><p class="rent"><i class="fa-solid fa-indian-rupee-sign"></i></p><p class="rent"><%= val.rent %></p></div>
+                </div>
+                <div class="ex5">
+                <div class="ex4"><i class="fa-solid fa-user-plus"></i></div>
+                <div class="ex3">
+                    <div class="detail"><p></p><p class="name"><%= val.username %></p></div>
+                    <div class="detail"><p  class="email"><i class="fa-solid fa-envelope"></i></p><p class="email"><%= val.email %></p></div>
+                    <div class="detail"><p class="contact" ><i class="fa-solid fa-phone"></i></p><p class="contact"><%= val.contact %></p></div>
+                </div>
+                </div>
+            </div>
+             <% } %>
+        <% }) %>
+         </div>
+         <script >
+           document.getElementById("navicon").addEventListener("click",()=>{
+           document.querySelector(".nav").classList.remove("hide");
+          });
+        </script>
+</body>
+</html>
